@@ -1,3 +1,5 @@
+import  json
+
 #10-6 加法运算
 """
 print("Please input two number\n")
@@ -56,3 +58,21 @@ print(line.count("row"))
 print(line.lower().count("row"))
 
 
+#10-11喜欢的数字
+number = input("What's your favorite number?")
+with open("favorite_number.json","w") as f_favorite:
+    json.dump(number,f_favorite)
+    print("Thanks! I'll remember that.")
+
+#10-12 记住喜欢的数字
+try:
+    with open("favorite_number.json") as f_w:
+        number = json.load(f_w)
+except FileNotFoundError:
+    number = input("What's your favorite number? ")
+    with open("favorite_number.json","w") as f_w:
+        json.load(number,f_w)
+    print("Thanks,I'll remember that")
+else:
+    print("I know your favorite number! It's " + str
+    (number) + "..")
