@@ -27,6 +27,6 @@ for node in root.findall("collection[@name='all.cs_hal']/node"):
                 "type":"1"
             }
             data = json.dumps(result)
-            print data
+            print (data)
             res = urllib2.urlopen(url, data.encode()).read()
             print (res)

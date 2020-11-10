@@ -1,7 +1,7 @@
 import json
 #读取到内存中
 number = ['1','4','6']
-with open("number.json",'w') as f_obj:
+with open("number.json", 'w') as f_obj:
     json.dump(number,f_obj)
 
 

@@ -1,13 +1,13 @@
 #关键字with 在不需要访问文件后将其文件关闭
 #open 函数
-with open("1txt",encoding='utf-8') as file_object: #将文件内容存在变量file_object中
+with open("1txt", encoding='utf-8') as file_object: #将文件内容存在变量file_object中
     contens = file_object.read()
     #rstrip 删除空白
     print(contens.rstrip())
 
 #\\反转  \t失败成制表符
-file_path = "D:\PyCharmProjects\python-class\\2test"
-with open("D:\PyCharmProjects\python-class\\2test",encoding='utf-8') as file_object:
+file_path = "/\\2test"
+with open("/\\2test", encoding='utf-8') as file_object:
     contens = file_object.read()
     print(contens)
 

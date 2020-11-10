@@ -30,12 +30,12 @@ while True:
         print("The sum of " + str(x) + " and " + str(y) + " is " + str(sum) + ".")
 """
 #10-8
-with open("cats.txt",'w') as cats:
+with open("cats.txt", 'w') as cats:
     cats.write("henry\n")
     cats.write("clarence\n")
     cats.write("mildred\n")
 
-with open("dogs.txt",'w') as cats:
+with open("dogs.txt", 'w') as cats:
     cats.write("willie\n")
     cats.write("annahootz\n")
     cats.write("summit\n")
@@ -60,7 +60,7 @@ print(line.lower().count("row"))
 
 #10-11喜欢的数字
 number = input("What's your favorite number?")
-with open("favorite_number.json","w") as f_favorite:
+with open("favorite_number.json", "w") as f_favorite:
     json.dump(number,f_favorite)
     print("Thanks! I'll remember that.")
 
@@ -70,7 +70,7 @@ try:
         number = json.load(f_w)
 except FileNotFoundError:
     number = input("What's your favorite number? ")
-    with open("favorite_number.json","w") as f_w:
+    with open("favorite_number.json", "w") as f_w:
         json.load(number,f_w)
     print("Thanks,I'll remember that")
 else:

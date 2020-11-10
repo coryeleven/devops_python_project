@@ -1,6 +1,4 @@
 #导入指定的模块
-from car import Car
-from car import ElectricCar
 import  car
 #导入所有的模块
 from  car import  *
@@ -8,7 +6,7 @@ my_car=Car("audi","A4",2016)
 print(my_car.get_descriptive_name())
 
 #
-my_new_car =  car.Car("BMW","X5",2020)
+my_new_car =  car.Car("BMW", "X5", 2020)
 print(my_new_car.get_descriptive_name())
 
 my_car.odometer_reading = 23
