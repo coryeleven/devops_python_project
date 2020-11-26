@@ -2,7 +2,7 @@
 import datetime
 import time
 import json
-import urllib2
+import urllib
 import xml.etree.ElementTree as ET
 
 Time = datetime.datetime.now().strftime("%Y-%m-%dT%H:%M:%S.000+0800")
