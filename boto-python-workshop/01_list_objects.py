@@ -6,11 +6,11 @@ from boto.s3.connection import S3Connection, OrdinaryCallingFormat
 from boto.s3.key import Key
 from boto.s3.prefix import Prefix
 
-host = "object.ecstestdrive.com"
-port = 443
+host = "8.136.2.245"
+port = 9000
 secure = port == 9021 or port == 443
-access_key_id = 'user1'
-secret_key = ''
+access_key_id = 'admin'
+secret_key = 'ChangeMe'
 debug_level = 2
 calling_format = OrdinaryCallingFormat()
 s3 = S3Connection(aws_access_key_id=access_key_id, aws_secret_access_key=secret_key, is_secure=secure, port=port,
@@ -56,24 +56,24 @@ for key_name in key_names:
     key.set_contents_from_string("data for key %s" % key_name, {"content-type": "text/plain"})
 
 
-def bucket_list():
-    """
-    Start a loop to experiment with bucket listing.
-    """
-    running = True
-    while running:
-        prefix = raw_input("Prefix: ")
-        delimiter = raw_input("Delimiter: ")
-        marker = raw_input("Marker: ")
-        results = bucket.list(prefix, delimiter, marker)
-        print "%30s %10s %s" % ("LastModified", "Size", "Key")
-        print "------------------------------ ---------- ------------------------------------------"
-        for result in results:
-            if type(result) is Key:
-                print "%30s %10d %s" % (result.last_modified, result.size, result.name)
-            if type(result) is Prefix:
-                print "%30s %10s %s" % ("", "(PREFIX)", result.name)
-        again = raw_input("Again? (y/n) ")
-        running = again == "y"
-
-bucket_list()
+# def bucket_list():
+#     """
+#     Start a loop to experiment with bucket listing.
+#     """
+#     running = True
+#     while running:
+#         prefix = raw_input("Prefix: ")
+#         delimiter = raw_input("Delimiter: ")
+#         marker = raw_input("Marker: ")
+#         results = bucket.list(prefix, delimiter, marker)
+#         print "%30s %10s %s" % ("LastModified", "Size", "Key")
+#         print "------------------------------ ---------- ------------------------------------------"
+#         for result in results:
+#             if type(result) is Key:
+#                 print "%30s %10d %s" % (result.last_modified, result.size, result.name)
+#             if type(result) is Prefix:
+#                 print "%30s %10s %s" % ("", "(PREFIX)", result.name)
+#         again = raw_input("Again? (y/n) ")
+#         running = again == "y"
+#
+# bucket_list()

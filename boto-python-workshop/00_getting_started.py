@@ -13,7 +13,7 @@ First, define your connection information
 '''
 
 # The hostname or IP address of your ECS system.
-host = "http://8.136.2.245"
+host = "8.136.2.245"
 
 # ECS runs S3 with SSL/TLS on 9021 and plaintext on 9020.  If you're behind a load balancer this will usually be
 # remapped to 80/443.
