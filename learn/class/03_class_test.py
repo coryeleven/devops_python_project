@@ -85,5 +85,5 @@ class Bird_B:
 cs = Bird_B()
 print(cs.hungry)
 cs.eat('yao')
-cs.eat('yap')
+cs.eat('ya')
 
