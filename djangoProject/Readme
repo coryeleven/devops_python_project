@@ -1,0 +1,25 @@
+Django介绍
+    python 最常用的 web 框架，使用最多，开发效率最高，开发难度最低的 web 框架
+Flask
+    Python 最灵活的 web 框架
+Tornado
+    Python web 框架
+    Python 异步服务器
+Web
+    作者 go die
+
+开始django 项目
+介绍开发环境
+Windows + Python 3.5
+    Django 1.8.2
+    pip install django==1.8.2
+    pillow
+    pip install pillow
+    django ckeditor
+    pip install django ckeditor
+pycharm
+
+
+创建应用
+Django鼓励开发者以松耦合的方式，将开发的代码编写成独立的模块，所以 django
+开发需要创建功能模块，也就是 app
