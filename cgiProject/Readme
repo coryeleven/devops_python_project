@@ -1,0 +1,24 @@
+Python
+    cgi 介绍
+    Cgi( 通用 网关接口 用来解析 脚本语言 。
+    根据 数据来源：
+    动态 网站 数据来源 用户 交互，数据库查询
+    静态 网站 数据来源页面
+    Html css + js + jq + bootstrap + vue.js 。 。。。 这些都是前端的，是 web 开发必学的
+    Java
+    Php
+    Python
+        Django
+        Flask
+        Tornado
+     Html本身不能调用数据库 在 HTML5 当中 不是绝对的,所以我们需要通过 后端 脚本 语言 调用数据库来做数据渲染
+
+Pythoncgi 折线图绘制
+Python web 开发方向， Python自带轻量级web服务器，我们在web开发的时候，不必考虑
+Apache 或者 nginx 的环境搭建
+
+Python cgi 有 自己的 web 服务器
+开启 服务器的命令
+Python2: python m CGIHTTPServer [port]
+Python3: python m http.server cgi [port]
+Port 代表端口，默认 8000
