@@ -1,0 +1,21 @@
+跳板机 堡垒机
+
+堡垒机功能分析：
+单点登录
+账号管理
+身份认证
+
+paramiko 用于python远程ssh 的模块
+pip install paramiko
+
+Ansible 框架核心的远程控制模块就是paramiko
+    1、Python处理服务器批量任务有极高的便捷性
+    2、paramiko的安装方便
+    3、和学习成本比较低
+
+
+threading 介绍
+Python 多线程的模块，我们通常用threading编写多线程脚本 threading是python内置的多线程模块，基于thread模块进行了封装
+1、 threading拥有丰富发原语
+2、 threading支持守护线程
+3、 threading可以类重写
