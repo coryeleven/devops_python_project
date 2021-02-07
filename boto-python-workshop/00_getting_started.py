@@ -32,7 +32,7 @@ secret_key = 'ChangeMe'
 # We can turn on debug level 2 here so you can see the HTTP request/response traffic.
 debug_level = 2
 
-# I generally recommend this when using boto to force path-style bucket addressing
+# I generally recommend this when using boto to force path-style bucket addressingl
 calling_format = OrdinaryCallingFormat()
 
 '''
@@ -52,13 +52,13 @@ s3 = S3Connection(aws_access_key_id=access_key_id, aws_secret_access_key=secret_
 
 # Since the above doesn't actually connect to the server, execute some sort of operation to validate the connection
 # information.
-s3.get_all_buckets()
+# s3.get_all_buckets()
 
 '''
 Create a bucket
 '''
-# bucket_name = "mybucket"
-# bucket = s3.create_bucket(bucket_name)
+bucket_name = "mybucket1"
+bucket = s3.create_bucket(bucket_name)
 #
 # '''
 # Create an object in the bucket

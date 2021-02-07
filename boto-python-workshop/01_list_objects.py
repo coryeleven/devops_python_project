@@ -8,7 +8,7 @@ from boto.s3.prefix import Prefix
 
 host = "8.136.2.245"
 port = 9000
-secure = port == 9021 or port == 443
+secure = port == 9020 or port == 9020
 access_key_id = 'admin'
 secret_key = 'ChangeMe'
 debug_level = 2
@@ -55,7 +55,7 @@ for key_name in key_names:
     key = bucket.new_key(key_name)
     key.set_contents_from_string("data for key %s" % key_name, {"content-type": "text/plain"})
 
-
+#
 # def bucket_list():
 #     """
 #     Start a loop to experiment with bucket listing.
