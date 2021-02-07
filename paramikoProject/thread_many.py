@@ -37,11 +37,15 @@ def main(host_list,command):
     thread_list = []
     print(host_list)
     for ip,username,password in host_list:
+        #threading.Thread 就是用线程来执行我们的功能
         thread = threading.Thread(target=getConnect,args=(ip,username,password,command))
+        # 将生成的线程加入到列表中
         thread_list.append(thread)
     for t in thread_list:
+        #遍历循环列表，开始执行
         t.start()
     for t in thread_list:
+        #遍历循环列表，挂起线程
         t.join()
     print(thread_list)
 
