@@ -6,6 +6,10 @@
       <sourceFolder url="file://$MODULE_DIR$/learn/class" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/learn/test_case" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/learn/aline_invasion" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/djangoProject" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/learning_log" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/learning_log/learning_logs" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/paramikoProject" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
