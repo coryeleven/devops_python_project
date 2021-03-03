@@ -3,10 +3,11 @@
 # @Author  : 海绵宝宝cory！！
 # @FileName: thread_queue.py
 # @Software: PyCharm
-# @Description:线程优先级队列queue,阻塞队列
+# @Description:线程优先级队列queue,阻塞队列,生产者和消费者彼此之间不直接通信，而是通过阻塞队列来进行通信
 
 import  threading,time
 import queue
+
 
 q = queue.Queue(maxsize=5)
 
@@ -26,4 +27,6 @@ p = threading.Thread(target=ProducerA)
 c = threading.Thread(target=ConsumerB)
 c.start()
 p.start()
+c.join()
+p.join()
 
