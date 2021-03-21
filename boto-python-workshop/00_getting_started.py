@@ -21,7 +21,7 @@ port = 9000
 
 # Whether to use SSL.  'True' if port 9021 and 'False' for port 9020.  If you're using a load balancer, SSL would be
 # port 443.
-secure = port == 9000 or port == 9000
+secure = port == 9020 or port == 9020
 
 # Your AWS access key ID is also known in ECS as your object user
 access_key_id = 'admin'
@@ -52,13 +52,13 @@ s3 = S3Connection(aws_access_key_id=access_key_id, aws_secret_access_key=secret_
 
 # Since the above doesn't actually connect to the server, execute some sort of operation to validate the connection
 # information.
-# s3.get_all_buckets()
+print(s3.get_all_buckets())
 
 '''
 Create a bucket
 '''
-bucket_name = "mybucket1"
-bucket = s3.create_bucket(bucket_name)
+# bucket_name = "mybucket1"
+# bucket = s3.create_bucket(bucket_name)
 #
 # '''
 # Create an object in the bucket

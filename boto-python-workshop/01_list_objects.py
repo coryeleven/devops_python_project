@@ -55,25 +55,25 @@ for key_name in key_names:
     key = bucket.new_key(key_name)
     key.set_contents_from_string("data for key %s" % key_name, {"content-type": "text/plain"})
 
-#
-# def bucket_list():
-#     """
-#     Start a loop to experiment with bucket listing.
-#     """
-#     running = True
-#     while running:
-#         prefix = raw_input("Prefix: ")
-#         delimiter = raw_input("Delimiter: ")
-#         marker = raw_input("Marker: ")
-#         results = bucket.list(prefix, delimiter, marker)
-#         print "%30s %10s %s" % ("LastModified", "Size", "Key")
-#         print "------------------------------ ---------- ------------------------------------------"
-#         for result in results:
-#             if type(result) is Key:
-#                 print "%30s %10d %s" % (result.last_modified, result.size, result.name)
-#             if type(result) is Prefix:
-#                 print "%30s %10s %s" % ("", "(PREFIX)", result.name)
-#         again = raw_input("Again? (y/n) ")
-#         running = again == "y"
-#
-# bucket_list()
+
+def bucket_list():
+    """
+    Start a loop to experiment with bucket listing.
+    """
+    running = True
+    while running:
+        prefix = input("Prefix: ")
+        delimiter = input("Delimiter: ")
+        marker = input("Marker: ")
+        results = bucket.list(prefix, delimiter, marker)
+        print ("%30s %10s %s" % ("LastModified", "Size", "Key"))
+        print ("------------------------------ ---------- ------------------------------------------")
+        for result in results:
+            if type(result) is Key:
+                print ("%30s %10d %s" % (result.last_modified, result.size, result.name))
+            if type(result) is Prefix:
+                print ("%30s %10s %s" % ("", "(PREFIX)", result.name))
+        again = input("Again? (y/n) ")
+        running = again == "y"
+
+bucket_list()
