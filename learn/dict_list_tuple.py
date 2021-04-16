@@ -47,6 +47,6 @@ def dict_main():
     print(str(dict))
 
 if __name__ == '__main__':
-   # list_main()
-   #  dict_main()
+   list_main()
+   dict_main()
    tuple_main()

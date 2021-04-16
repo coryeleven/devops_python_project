@@ -21,7 +21,7 @@ port = 9000
 
 # Whether to use SSL.  'True' if port 9021 and 'False' for port 9020.  If you're using a load balancer, SSL would be
 # port 443.
-secure = port == 9020 or port == 9020
+secure = port == 9000 or port == 9000
 
 # Your AWS access key ID is also known in ECS as your object user
 access_key_id = 'admin'

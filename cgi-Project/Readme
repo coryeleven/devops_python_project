@@ -18,6 +18,7 @@ Python web 开发方向， Python自带轻量级web服务器，我们在web开�
 Apache 或者 nginx 的环境搭建
 
 Python cgi 有 自己的 web 服务器
+
 开启 服务器的命令
 Python2: python m CGIHTTPServer [port]
 Python3: python m http.server cgi [port]
