@@ -1,8 +1,8 @@
 import io
 import GetConnection
 
-objectNames = ["testo1", "testo2", "testo3"]
-testBucketName = "testtest"
+objectNames = ["test.txt"]
+testBucketName = "bucket1"
 fileInRam = io.BytesIO(b'data stored in RAM')
 
 if __name__ == '__main__':

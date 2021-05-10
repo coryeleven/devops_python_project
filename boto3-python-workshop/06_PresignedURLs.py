@@ -2,8 +2,8 @@ import requests
 import GetConnection
 
 testNamespace = "testns1"
-testBucketName = "testtest"
-testObjectName = "testLarge"
+testBucketName = "bucket1"
+testObjectName = "test.txt"
 
 if __name__ == '__main__':
     s3 = GetConnection.getConnection()
@@ -18,4 +18,5 @@ if __name__ == '__main__':
         }
     )
     response = requests.get(url)
+    print(url)
     print("raw data get from the url: " + response.content.decode())

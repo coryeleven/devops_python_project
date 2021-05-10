@@ -32,6 +32,7 @@ def tuple_main():
     t1[2][1] = 1
     t1[2][2] = 2
     print(str(t1))
+    print(str(t1[2][0]))
 
 
 
@@ -47,6 +48,6 @@ def dict_main():
     print(str(dict))
 
 if __name__ == '__main__':
-   list_main()
-   dict_main()
+   # list_main()
+   # dict_main()
    tuple_main()
