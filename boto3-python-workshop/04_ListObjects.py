@@ -1,7 +1,7 @@
 import GetConnection
 
 objectNames = ["testo1", "testo2", "testo3"]
-testBucketName = "testtest"
+testBucketName = "bucket1"
 
 if __name__ == '__main__':
     s3 = GetConnection.getConnection()
