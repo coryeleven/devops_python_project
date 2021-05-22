@@ -14,7 +14,7 @@ def tick():
 if __name__ == '__main__':
     scheduler = BlockingScheduler()
     #触发器trigger 传入cron,hour,minute 值为数字或字符串都可以
-    scheduler.add_job(tick,'cron',hour= 9,minute=30)
+    scheduler.add_job(tick,'cron',hour= 17,minute=33)
     print (os.name)
     print('Press Ctrl + {0} to exit'.format('Break' if os.name == 'nt' else 'C'))
 
