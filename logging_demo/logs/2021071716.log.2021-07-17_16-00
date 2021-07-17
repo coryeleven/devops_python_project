@@ -1,0 +1,22 @@
+2021-07-17 16:00:53,421 - logging_base.py - <module> -  INFO - Start output log
+2021-07-17 16:00:53,422 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 16:00:53,422	File "logging_roll.py",line 26	ERROR: test log
+2021-07-17 16:01:13,425 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 16:01:13,425	File "logging_roll.py",line 26	ERROR: test log
+2021-07-17 16:01:33,426 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 16:01:33,426	File "logging_roll.py",line 26	ERROR: test log
+2021-07-17 16:01:53,429 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 16:01:53,429	File "logging_roll.py",line 26	ERROR: test log
+2021-07-17 16:02:13,430 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 16:02:13,430	File "logging_roll.py",line 26	ERROR: test log
+2021-07-17 16:02:33,429 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 16:02:33,429	File "logging_roll.py",line 26	ERROR: test log
+2021-07-17 16:02:53,433 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 16:03:13,438 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 16:03:33,442 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 16:03:53,442 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 16:04:13,446 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 16:04:33,446 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 16:04:53,445 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 16:05:13,450 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 16:05:33,454 - logging_roll.py - backroll -  ERROR - test log

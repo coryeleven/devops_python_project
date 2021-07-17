@@ -1,0 +1,135 @@
+2021-07-17 21:21:31,805 - logging_base.py - <module> -  INFO - Start output log
+2021-07-17 21:21:31,805 - logging_traceback.py - <module> -  ERROR - Failed to open file
+Traceback (most recent call last):
+  File "/Users/cory/Documents/Cory-Python/python/logging_demo/logging_traceback.py", line 21, in <module>
+    open('/path/to/does/not/exist', 'rb')
+FileNotFoundError: [Errno 2] No such file or directory: '/path/to/does/not/exist'
+2021-07-17 21:21:31,805 - logging_traceback.py[line:25] - ERROR: Failed to open file
+Traceback (most recent call last):
+  File "/Users/cory/Documents/Cory-Python/python/logging_demo/logging_traceback.py", line 21, in <module>
+    open('/path/to/does/not/exist', 'rb')
+FileNotFoundError: [Errno 2] No such file or directory: '/path/to/does/not/exist'
+2021-07-17 21:21:31,807 - logging_traceback.py - <module> -  ERROR - [Errno 2] No such file or directory: '/path/to/does/not/exist'
+2021-07-17 21:21:31,807 - logging_traceback.py[line:26] - ERROR: [Errno 2] No such file or directory: '/path/to/does/not/exist'
+2021-07-17 21:21:50,486 - logging_base.py - <module> -  INFO - Start output log
+2021-07-17 21:21:50,487 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:21:50,487	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:21:50,487 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:21:50,487	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:21:50,487 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:21:50,487	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:21:50,487 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:21:50,487	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:21:50,487 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:21:50,487	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:21:50,487 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:21:50,487	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:21:50,487 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:21:50,487	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:21:50,488 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:21:50,488	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:21:50,488 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:21:50,488	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:21:50,488 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:21:50,488	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:21:50,488 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:21:50,488	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:21:50,488 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:21:50,488	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:21:50,488 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:21:50,488	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:21:50,488 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:21:50,488	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:21:50,488 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:21:50,488	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:21:50,489 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:21:50,489	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:21:50,489 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:21:50,489	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:21:50,489 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:21:50,489	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:21:50,489 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:21:50,489	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:21:50,489 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:21:50,489	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:21:50,489 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:21:50,489	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:21:50,489 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:21:50,489	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:21:50,489 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:21:50,489	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:21:50,490 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:21:50,490	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:21:50,490 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:21:50,490	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:21:50,490 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:21:50,490	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:21:50,490 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:21:50,490	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:21:50,490 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:21:50,490	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:21:50,491 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:21:50,491	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:21:50,491 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:21:50,491	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:22:56,308 - logging_base.py - <module> -  INFO - Start output log
+2021-07-17 21:22:56,309 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:22:56,309	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:22:56,309 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:22:56,309	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:22:56,309 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:22:56,309	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:22:56,309 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:22:56,309	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:22:56,310 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:22:56,310	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:22:56,310 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:22:56,310	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:22:56,310 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:22:56,310	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:22:56,310 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:22:56,310	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:22:56,310 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:22:56,310	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:22:56,310 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:22:56,310	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:22:56,311 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:22:56,311	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:22:56,311 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:22:56,311	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:22:56,311 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:22:56,311	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:22:56,311 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:22:56,311	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:22:56,311 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:22:56,311	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:22:56,311 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:22:56,311	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:22:56,311 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:22:56,311	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:22:56,312 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:22:56,312	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:22:56,312 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:22:56,312	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:22:56,312 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:22:56,312	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:22:56,312 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:22:56,312	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:22:56,312 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:22:56,312	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:22:56,321 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:22:56,321	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:22:56,321 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:22:56,321	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:22:56,321 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:22:56,321	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:22:56,321 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:22:56,321	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:22:56,322 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:22:56,322	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:22:56,322 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:22:56,322	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:22:56,322 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:22:56,322	File "logging_roll.py",line 40	ERROR: test log
+2021-07-17 21:22:56,322 - logging_roll.py - backroll -  ERROR - test log
+2021-07-17 21:22:56,322	File "logging_roll.py",line 40	ERROR: test log

@@ -16,7 +16,7 @@ class Registration:
             self.school[magir].append(student)
             print("报名成功")
         else:
-            print("Sorrt,报名失败，没有这样的课程 %s"%magir)
+            print("Sorry,报名失败，没有这样的课程 %s"%magir)
 
 
 if __name__ == '__main__':
