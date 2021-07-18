@@ -1,8 +1,7 @@
 import time
-import os 
-print(os.getcwd())
-with open("./ad.txt","rb") as f:
-    f.seek(0,2)
+from bigfiel import file_name
+with open(file_name,"rb") as f:
+    f.seek(0,2) #将光标移动之文件末尾
     while True:
         line = f.read()
         if line:
