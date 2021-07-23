@@ -6,7 +6,7 @@ config.read("pip.ini")
 print("遍历配置信息：")
 
 for section in config.sections():
-    print(f"selection is [{section}]")
+    print(f"section is [{section}]")
     for key in config[section]:
         print(f"key is [{key}],value is [{config[section][key]}]")
 
