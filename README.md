@@ -1,5 +1,7 @@
 ## python3
-### python install paramiko
-### python install logging
-### python install redis
-### python install mongodb
+### pip install paramiko
+### pip install logging
+### pip install redis
+### pip install mongodb
+### pip install click
+### click 模块，命令行
